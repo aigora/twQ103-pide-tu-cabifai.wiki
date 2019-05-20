@@ -1,6 +1,6 @@
-Welcome to the twQ103-pide-tu-cabifai wiki!
+![](https://github.com/aigora/twQ103-pide-tu-cabifai/blob/master/logo.png)
 
--->Resumen del trabajo:
+# Resumen del trabajo:
 
 Hemos tratado de diseñar una aplicación que permitiese al usuario elegir una ruta de viaje de forma rápida y sencilla. 
 El programa permite al usuario llevar a cabo las siguientes acciones:
