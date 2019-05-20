@@ -1,22 +1,31 @@
 ![](https://github.com/aigora/twQ103-pide-tu-cabifai/blob/master/logo.png)
 
-# Resumen del trabajo:
+## Resumen del trabajo:
 
 Hemos tratado de diseñar una aplicación que permitiese al usuario elegir una ruta de viaje de forma rápida y sencilla. 
 El programa permite al usuario llevar a cabo las siguientes acciones:
 
--Registrarse
--Iniciar sesión
--Ver los usuarios registrados en la app
--Ver las rutas disponibles y elegir la que desee
+-Registrarse.
+
+-Iniciar sesión.
+
+-Ver los usuarios registrados en la app.
+
+-Ver las rutas disponibles y elegir la que desee.
+
 -Ver el coste del viaje así como el tiempo de duración del mismo y un detallado mapa del trayecto.
-Como funciona.
+
+### Como funciona.
+
 
 Nada mas inicializar el programa aparece el menú de inicio. En dicho menú se pueden seleccionar tres opciones:
 
-1.-Iniciar sesión
-2.-Crear cuenta
-3.-Salir de la app
+1.-Iniciar sesión.
+
+2.-Crear cuenta.
+
+3.-Salir de la app.
+https://github.com/aigora/twQ103-pide-tu-cabifai/blob/master/menu%20(2)%20-%20copia.png
 
 Iniciar sesión-> Se accede Pulsando '1', a continuación se pedirá al usuario el nombre que empleó al hacer el registro y su contraseña. (Si son correctos ambos se permitirá al usuario iniciar sesión)
 Crear cuenta-> Se accede Pulsando '2', se solicita al usuario una serie de datos personales además de una contraseña. Una vez se rellenan todos los campos se crea la cuenta.
