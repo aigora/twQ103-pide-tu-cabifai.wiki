@@ -10,7 +10,7 @@ El programa permite al usuario llevar a cabo las siguientes acciones:
 -Ver los usuarios registrados en la app
 -Ver las rutas disponibles y elegir la que desee
 -Ver el coste del viaje así como el tiempo de duración del mismo y un detallado mapa del trayecto.
--->Como funciona.
+Como funciona.
 
 Nada mas inicializar el programa aparece el menú de inicio. En dicho menú se pueden seleccionar tres opciones:
 
